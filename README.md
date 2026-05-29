@@ -1,11 +1,11 @@
 ### Hi there 👋
 
-I'm **Yuandingrui (袁丁锐)**, a FinTech student at South China Normal University (SCNU).
+I'm **DingRui Yuan (袁丁锐)**, a FinTech student at South China Normal University (SCNU).
 
 - 🎓 Majoring in Financial Technology, expected 2027
 - 📊 Focused on quantitative finance, factor investing, and data-driven strategy research
 - 🤖 Building AI-powered applications with modern stacks
-- 🌐 Personal site: [yuandingrui.io](https://yuandingrui.io)
+- 🌐 Personal site: [yuandingrui.github.io](https://yuandingrui.github.io)
 
 ---
 
@@ -38,4 +38,4 @@ AI-powered sleep recovery assistant built with **DeepSeek + Next.js**. Analyzes 
 
 - Email: [1054133087@qq.com](mailto:1054133087@qq.com)
 - GitHub: [@yuandingrui](https://github.com/yuandingrui)
-- Website: [yuandingrui.io](https://yuandingrui.io)
+- Website: [yuandingrui.github.io](https://yuandingrui.github.io)
